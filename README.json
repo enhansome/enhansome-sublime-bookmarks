@@ -595,8 +595,8 @@
                 "id": 14823414,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-28T17:16:49Z",
-                "open_issues": 192,
+                "last_commit": "2026-11-28T21:38:50Z",
+                "open_issues": 188,
                 "owner": "python-rope",
                 "repo": "rope",
                 "stars": 2247,
@@ -1021,7 +1021,7 @@
                 "id": 4361634,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-18T17:39:15Z",
+                "last_commit": "2026-11-29T14:55:13Z",
                 "open_issues": 47,
                 "owner": "SublimeText-Markdown",
                 "repo": "MarkdownEditing",
@@ -1243,7 +1243,7 @@
                 "open_issues": 17,
                 "owner": "dempfi",
                 "repo": "ayu",
-                "stars": 4432,
+                "stars": 4433,
                 "topics": [
                   "ayu",
                   "dark-theme",
@@ -1580,7 +1580,7 @@
                 "open_issues": 87,
                 "owner": "adobe-fonts",
                 "repo": "source-code-pro",
-                "stars": 20460,
+                "stars": 20461,
                 "topics": [
                   "afdko",
                   "fonts",
@@ -1602,7 +1602,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:21:36.752Z",
+    "last_updated": "2026-11-29T18:49:00.460Z",
     "original_repository_info": {
       "archived": false,
       "description": "Sublime Text essential plugins and resources",
