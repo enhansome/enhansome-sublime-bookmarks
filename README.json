@@ -595,8 +595,8 @@
                 "id": 14823414,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-30T11:17:33Z",
-                "open_issues": 193,
+                "last_commit": "2026-12-02T00:07:03Z",
+                "open_issues": 181,
                 "owner": "python-rope",
                 "repo": "rope",
                 "stars": 2249,
@@ -969,7 +969,7 @@
                 "open_issues": 64,
                 "owner": "SublimeText",
                 "repo": "LaTeXTools",
-                "stars": 2025,
+                "stars": 2026,
                 "topics": [
                   "auto-complete",
                   "latex",
@@ -1339,7 +1339,7 @@
                 "open_issues": 11,
                 "owner": "lefoy",
                 "repo": "cyanide-theme",
-                "stars": 174,
+                "stars": 175,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:13:13.472Z"
@@ -1580,7 +1580,7 @@
                 "open_issues": 87,
                 "owner": "adobe-fonts",
                 "repo": "source-code-pro",
-                "stars": 20461,
+                "stars": 20466,
                 "topics": [
                   "afdko",
                   "fonts",
@@ -1602,7 +1602,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:33:00.630Z",
+    "last_updated": "2026-12-02T08:09:52.017Z",
     "original_repository_info": {
       "archived": false,
       "description": "Sublime Text essential plugins and resources",
